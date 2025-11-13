@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <title>Caro Online</title>
+  <style>
+    body { font-family: system-ui, sans-serif; display:flex; gap:20px; padding:20px; }
+    #panel { min-width: 250px; }
+    button { padding:8px 12px; margin-right:8px; }
+    canvas { border:1px solid #333; cursor: pointer; }
+    #log { white-space: pre-wrap; font-size: 12px; background:#f7f7f7; padding:8px; border-radius:6px; max-height:200px; overflow:auto; }
+  </style>
+</head>
+<body>
+  <div id="panel">
+    <h2>Caro 15×15</h2>
+    <div id="status">Chưa kết nối…</div>
+    <div style="margin:8px 0">
+      <button id="btnQueue">Ghép cặp</button>
+      <button id="btnReset" disabled>Reset ván</button>
+    </div>
+    <h4>Log</h4>
+    <div id="log"></div>
+  </div>
+
+  <canvas id="board" width="600" height="600"></canvas>
+
+  <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
